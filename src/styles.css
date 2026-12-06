@@ -22,7 +22,7 @@ button:disabled { cursor: default; }
 .grid { display: grid; gap: 2px; background: rgba(255,255,255,.92); padding: 8px; border-radius: 12px; }
 .lbl { font-size: 11px; color: #456; display: flex; align-items: center; justify-content: center; }
 .cell { aspect-ratio: 1; padding: 0; border-radius: 3px; border: 0; background: #bfe0f5; font-size: 12px; font-weight: 700; }
-.cell:not(:disabled):hover { background: #8cc6ec; }
+.cell:not(:disabled):not(.hit):not(.miss):hover { background: #8cc6ec; }
 .cell.ship { background: #5d6d7e; }
 .cell.hit { background: #e74c3c; color: #fff; }
 .cell.sunk { background: #7b1d14; }
