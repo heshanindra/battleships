@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: linear-gradient(160deg, #0b3d63, #1b6fa8); color: #10263a; min-height: 100vh; }
+.app { max-width: 1100px; margin: 0 auto; padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: center; color: #fff; }
+h1 { margin: 8px 0; }
+button { font: inherit; padding: 8px 12px; border-radius: 10px; border: 1px solid #9bb; background: #fff; cursor: pointer; }
+button:disabled { cursor: default; }
+.panel { background: rgba(255,255,255,.92); border-radius: 16px; padding: 16px; box-shadow: 0 8px 24px rgba(0,0,0,.2); }
+.menu { max-width: 420px; margin: 40px auto; display: flex; flex-direction: column; gap: 12px; }
+.setup { display: grid; grid-template-columns: 300px 1fr; gap: 16px; align-items: start; }
+@media (max-width: 800px) { .setup, .boards { grid-template-columns: 1fr !important; } }
+.hint { font-size: 13px; color: #456; }
+.fleet { list-style: none; padding: 0; display: grid; gap: 6px; }
+.ship-btn { width: 100%; text-align: left; }
+.ship-btn.sel { border: 2px solid #1b6fa8; background: #e4f1fb; }
+.ship-btn.done { opacity: .5; }
+.pips { color: #1b6fa8; letter-spacing: 1px; }
+.row { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.count { font-weight: 600; }
+.ready { width: 100%; background: #22a35a; color: #fff; border: 0; padding: 12px; font-size: 18px; font-weight: 600; }
+.ready.alt { background: #1b6fa8; }
+.grid { display: grid; gap: 2px; background: rgba(255,255,255,.92); padding: 8px; border-radius: 12px; }
+.lbl { font-size: 11px; color: #456; display: flex; align-items: center; justify-content: center; }
+.cell { aspect-ratio: 1; padding: 0; border-radius: 3px; border: 0; background: #bfe0f5; font-size: 12px; font-weight: 700; }
+.cell:not(:disabled):hover { background: #8cc6ec; }
+.cell.ship { background: #5d6d7e; }
+.cell.hit { background: #e74c3c; color: #fff; }
+.cell.sunk { background: #7b1d14; }
+.cell.miss { background: #e8f3fa; color: #1b6fa8; }
+.cell.pv-ok { background: #6fd39a; }
+.cell.pv-bad { background: #f3a29a; }
+.boards { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.boards h3 { color: #fff; margin: 4px 0 8px; }
+.log { color: #fff; font-size: 18px; min-height: 26px; }
